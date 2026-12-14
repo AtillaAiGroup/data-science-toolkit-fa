@@ -14,6 +14,15 @@ with Persian Markdown/HTML reports.**
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![AtillAI](https://img.shields.io/badge/by-AtillAI-orange)](https://atillai.ir)
 
+![Measured EDA output on the bundled synthetic Persian CSV: Spearman correlation heatmap, missing-value and outlier scan, and city profile](docs/assets/results.svg)
+
+![Architecture: CSV in, normalise Persian digits, profile columns, quality scan, correlate, render the report](docs/assets/architecture.svg)
+
+*Figures are generated from a real run on the bundled **synthetic** sample
+(60 rows × 7 columns) by
+[`scripts/make_figures.py`](scripts/make_figures.py) — regenerate with
+`pip install -e ".[figures]" && python scripts/make_figures.py`.*
+
 ---
 
 ## دامنهٔ صادقانهٔ این پروژه | Honest scope
